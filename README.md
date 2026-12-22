@@ -5,7 +5,7 @@ Next SMART train for your usual San Rafael ⇄ Cotati trip, plus the closest sta
 I built this project as a simple solution to a problem I've been facing as a frequent passenger of the SMART Train. The problem: I was always have to check the train times, through the SMART website's timetable spreadsheet. This can be a very tedious constant task, where I have to rely on only my eyes to correctly see the train times.  
 
 
-> [!WARNING]
+> [!NOTE]
 > I collaborated with Claude (via Claude Code) to develop this project. I have reviewed all of the code it generated, and understand the design decisions and implementation.
 > I directed the work, reviewed the output, and heavily tested it against my original `spec.md` to meet the standards I set for the project.
 
