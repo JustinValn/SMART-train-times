@@ -15,7 +15,7 @@
       "database_name": "smart-train",
       // Replace with the id printed by `wrangler d1 create smart-train`.
       // Local development (npm run db:local / npm run dev) works without it.
-      "database_id": "00000000-0000-0000-0000-000000000000"
+      "database_id": "418152a5-6ad3-49d4-bf77-88d22d828ca9"
     }
   ]
 }
