@@ -9,8 +9,9 @@ I built this project as a simple solution to a problem I've been facing as a fre
 > I collaborated with Claude (via Claude Code) to develop this project. I have reviewed all of the code it generated, and understand the design decisions and implementation.
 > I directed the work, reviewed the output, and heavily tested it against my original `spec.md` to meet the standards I set for the project.
 
+
 # Demo:
-- **Live site**: 
+- **Live site**: https://smart-train-times.valenciapages.workers.dev/
 - **Source code**: https://github.com/JustinValn/smart-train-times
 
 ## Run it locally
